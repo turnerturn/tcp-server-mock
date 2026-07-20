@@ -1,0 +1,5 @@
+/workspaces/codespaces-react/tcp-mock/src/main/java/com/example/tcpmock/TcpMockApplication.java
+/workspaces/codespaces-react/tcp-mock/src/main/java/com/example/tcpmock/config/TcpMockProperties.java
+/workspaces/codespaces-react/tcp-mock/src/main/java/com/example/tcpmock/server/TcpServerLifecycle.java
+/workspaces/codespaces-react/tcp-mock/src/main/java/com/example/tcpmock/service/MockResponseService.java
+/workspaces/codespaces-react/tcp-mock/src/main/java/com/example/tcpmock/service/TemplateRenderer.java

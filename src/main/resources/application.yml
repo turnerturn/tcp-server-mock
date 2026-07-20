@@ -1,0 +1,31 @@
+tcp-mock:
+  server:
+    host: 0.0.0.0
+    port: 1502
+    charset: UTF-8
+    read-timeout-ms: 200
+    backlog: 50
+
+  # Global default values available to every template as ${key}.
+  defaults:
+    device: unknown-device
+    status: OK
+    count: "1"
+
+  # Echo is used only when no mock pattern matches.
+  echo:
+    enabled: true
+
+  # Used only when no mock matches and echo is disabled.
+  no-match-template: "NO_MATCH request=${request} device=${device}"
+
+  mocks:
+    - name: read-register
+      request-pattern: '^READ\s+(?<address>\d+)\s*(?<count>\d+)?$'
+      response-template: 'ADDR=${address|0};COUNT=${count|1};STATUS=${status|OK}'
+      defaults:
+        count: "1"
+
+    - name: ping
+      request-pattern: '^PING(?:\s+(?<target>[A-Za-z0-9_-]+))?$'
+      response-template: 'PONG target=${target|controller} device=${device}'

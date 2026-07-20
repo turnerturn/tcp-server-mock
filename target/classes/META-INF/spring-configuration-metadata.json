@@ -1,0 +1,75 @@
+{
+  "groups": [
+    {
+      "name": "tcp-mock",
+      "type": "com.example.tcpmock.config.TcpMockProperties",
+      "sourceType": "com.example.tcpmock.config.TcpMockProperties"
+    },
+    {
+      "name": "tcp-mock.echo",
+      "type": "com.example.tcpmock.config.TcpMockProperties$Echo",
+      "sourceType": "com.example.tcpmock.config.TcpMockProperties",
+      "sourceMethod": "getEcho()"
+    },
+    {
+      "name": "tcp-mock.server",
+      "type": "com.example.tcpmock.config.TcpMockProperties$Server",
+      "sourceType": "com.example.tcpmock.config.TcpMockProperties",
+      "sourceMethod": "getServer()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "tcp-mock.defaults",
+      "type": "java.util.Map<java.lang.String,java.lang.String>",
+      "sourceType": "com.example.tcpmock.config.TcpMockProperties"
+    },
+    {
+      "name": "tcp-mock.echo.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.example.tcpmock.config.TcpMockProperties$Echo",
+      "defaultValue": true
+    },
+    {
+      "name": "tcp-mock.mocks",
+      "type": "java.util.List<com.example.tcpmock.config.TcpMockProperties$MockRule>",
+      "sourceType": "com.example.tcpmock.config.TcpMockProperties"
+    },
+    {
+      "name": "tcp-mock.no-match-template",
+      "type": "java.lang.String",
+      "sourceType": "com.example.tcpmock.config.TcpMockProperties"
+    },
+    {
+      "name": "tcp-mock.server.backlog",
+      "type": "java.lang.Integer",
+      "sourceType": "com.example.tcpmock.config.TcpMockProperties$Server",
+      "defaultValue": 50
+    },
+    {
+      "name": "tcp-mock.server.charset",
+      "type": "java.lang.String",
+      "sourceType": "com.example.tcpmock.config.TcpMockProperties$Server",
+      "defaultValue": "UTF-8"
+    },
+    {
+      "name": "tcp-mock.server.host",
+      "type": "java.lang.String",
+      "sourceType": "com.example.tcpmock.config.TcpMockProperties$Server",
+      "defaultValue": "0.0.0.0"
+    },
+    {
+      "name": "tcp-mock.server.port",
+      "type": "java.lang.Integer",
+      "sourceType": "com.example.tcpmock.config.TcpMockProperties$Server",
+      "defaultValue": 1502
+    },
+    {
+      "name": "tcp-mock.server.read-timeout-ms",
+      "type": "java.lang.Integer",
+      "sourceType": "com.example.tcpmock.config.TcpMockProperties$Server",
+      "defaultValue": 200
+    }
+  ],
+  "hints": []
+}
